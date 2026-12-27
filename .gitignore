@@ -1,0 +1,25 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local runtime & user databases (sensitive PII)
+users.db
+*.db
+*.sqlite
+*.sqlite3
+.app_profile/
+
+# Environment & secrets
+.env
+.env.*
+
+# Backups & editor/OS artifacts
+*_backup.*
+*.bak
+*.tmp
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <defs>
+    <linearGradient id="shieldRight" x1="60" y1="14" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="swooshGrad" x1="18" y1="78" x2="104" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+  </defs>
+
+  <!-- Shield body -->
+  <path d="M60 14L26 26.5V56.5C26 78.5 40.5 96.5 60 104C79.5 96.5 94 78.5 94 56.5V26.5L60 14Z" fill="#FFFFFF" />
+  <path d="M60 14L94 26.5V56.5C94 78.5 79.5 96.5 60 104V14Z" fill="#EFF6FF" />
+
+  <!-- Shield outline (navy left, blue right) -->
+  <path d="M60 14L26 26.5V56.5C26 78.5 40.5 96.5 60 104" stroke="#0F2C6B" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M60 14L94 26.5V56.5C94 78.5 79.5 96.5 60 104" stroke="url(#shieldRight)" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- Briefcase inside shield -->
+  <path d="M51 43V39.5C51 37.6 52.6 36 54.5 36H65.5C67.4 36 69 37.6 69 39.5V43" stroke="#0F2C6B" stroke-width="4" stroke-linecap="round" />
+  <rect x="39" y="43" width="42" height="28" rx="4.5" fill="#0F2C6B" />
+  <path d="M39 53.5C46 56.5 53 57.5 60 57.5C67 57.5 74 56.5 81 53.5" stroke="#FFFFFF" stroke-width="2.2" />
+  <rect x="56.5" y="54.5" width="7" height="6" rx="1.5" fill="#FFFFFF" />
+
+  <!-- Blue orbit swoosh -->
+  <path d="M23 70C13 78 24 89 48 82C74 74 104 52 99 35C97.5 30.5 94 28.5 91 28.5C94 33 93 40 87 48C76 62 51 74 32 76C25 76.5 23 73 23 70Z" fill="url(#swooshGrad)" />
+
+  <!-- Red 4-point star -->
+  <path d="M97 10L99.7 17.3L107 20L99.7 22.7L97 30L94.3 22.7L87 20L94.3 17.3L97 10Z" fill="#DC2626" />
+</svg>
